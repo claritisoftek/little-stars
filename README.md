@@ -1,5 +1,9 @@
 # Little Stars
 
+**[View live demo ↗](https://claritisoftek.github.io/little-stars/)** · [Admin preview](https://claritisoftek.github.io/little-stars/admin/)
+
+The GitHub Pages demo runs in your browser. Try the classroom gallery, bus animation and sample tour request. The admin preview is a screenshot. No forms send personal details to a server.
+
 A preschool website that takes parents from exploring the classroom to requesting a tour. Staff can update the site and manage inquiries in the same application.
 
 **Node.js 24 · JavaScript · Three.js · Cloudflare Workers · D1 · R2**
@@ -34,6 +38,10 @@ Local SQLite data and uploads stay in `.local/`. To require a local password, se
 The build writes `dist/server/index.js`. The hosted version expects a trusted Sites gateway that authenticates users and replaces the identity header. Keep the Worker behind that gateway. Bind D1 as `DB` and R2 as `BUCKET`, apply the [migrations](drizzle/) and set the private `ADMIN_EMAIL` binding in the hosting environment.
 
 For Sites deployments, copy [hosting.example.json](hosting.example.json) to `.openai/hosting.json` and set your own project ID before building. Local builds work without that file. See [operator notes](docs/operations.md) for more details.
+
+## Build the Pages demo
+
+Run `npm ci` and `npm run pages` with Node.js 24.2 or newer. Serve `dist/pages/` through a local HTTP server to preview the site. The `gh-pages` branch holds the published static files. The full application and its backend remain on `main`.
 
 ## License
 

@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en"><head>
+<meta http-equiv="Content-Security-Policy" content="connect-src 'self'; form-action 'none'; base-uri 'self'">
+<meta name="robots" content="noindex">
+<script src="./demo.js"></script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Little Stars | Kids Learning Center</title>
+<meta name="description" content="Explore our preschool programs, meet our playful characters and book a school tour at Little Stars.">
+<link rel="icon" href="./art/star.webp"><link rel="preload" href="./fredoka.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="./style.css"><script type="module" src="./site.js"></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<clipPath id="gardenClip" clipPathUnits="objectBoundingBox"><path d="M0 .23 C.10 -.20 .43 .17 .67 .042 Q.89 -.03 1 .044 L1 1 H0Z"/></clipPath>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12H20M14 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="puff" viewBox="0 0 120 50"><path d="M9 45C-8 42 2 24 14 26Q15 12 31 16C39 -7 78 -5 81 19Q98 10 104 30C122 25 125 44 111 45Z" fill="url(#cloud)"/></symbol>
+<linearGradient id="cloud" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".65" stop-color="#fbfdff"/><stop offset="1" stop-color="#b8e8ff"/></linearGradient>
+<linearGradient id="red" x2=".15" y2="1"><stop stop-color="#ff98a4"/><stop offset=".35" stop-color="#ff5a72"/><stop offset="1" stop-color="#ed214e"/></linearGradient>
+<linearGradient id="gold" x2="0" y2="1"><stop stop-color="#fff588"/><stop offset="1" stop-color="#ffaf0f"/></linearGradient>
+<linearGradient id="blue" x2="0" y2="1"><stop stop-color="#77e4ff"/><stop offset="1" stop-color="#0575ce"/></linearGradient>
+<symbol id="blocks" viewBox="0 0 86 75">
+<g stroke="#143958" stroke-width="3.2" stroke-linejoin="round" transform="rotate(-6 43 40)"><path d="M7 38l30-6 14 11-4 25-29 4-11-9Z" fill="#ff9a18"/><path d="M7 38l27-4v25L7 63Z" fill="url(#red)"/><path d="M39 37l30-2 10 8v22l-28 6-12-10Z" fill="#0ab58f"/><path d="M50 44l28-2v23l-28 5Z" fill="url(#blue)"/><path d="M25 12l26-6 12 8v24l-25 4-13-7Z" fill="#ff9b15"/><path d="M37 18l26-4v24l-26 4Z" fill="url(#gold)"/><path d="M25 12l12 6M39 37l11 7M34 59l9 6" fill="none"/></g>
+<g font-family="Fredoka" font-size="20" font-weight="700" fill="#fff" text-anchor="middle" transform="rotate(-9 43 40)"><text x="50" y="36" fill="#164374">A</text><text x="20" y="57">B</text><text x="64" y="64">C</text></g></symbol>
+<symbol id="safe" viewBox="0 0 86 75"><g stroke="#123852" stroke-linejoin="round" stroke-width="3.3"><path d="M43 4Q58 14 74 15Q75 58 43 71Q11 58 12 15Q28 14 43 4Z" fill="url(#blue)"/><path d="M43 11Q56 19 67 20Q68 51 43 63Q18 51 19 20Q30 19 43 11Z" fill="url(#gold)" stroke-width="2.4"/><path d="M30 36l9 9 17-18" fill="none" stroke-linecap="round" stroke-width="7" stroke="#147e67"/></g></symbol>
+<symbol id="teachers" viewBox="0 0 86 75"><g stroke="#173959" stroke-width="3.1"><path d="M4 59v-7a16 16 0 0132 0v7Z" fill="url(#red)"/><circle cx="20" cy="27" r="12" fill="#ffd263"/><path d="M50 59v-7a16 16 0 0132 0v7Z" fill="url(#gold)"/><circle cx="66" cy="27" r="12" fill="#ffb889"/><path d="M22 65v-7a21 21 0 1142 0v7Q42 70 22 65Z" fill="url(#blue)"/><circle cx="43" cy="21" r="15" fill="#ffca99"/><path d="M29 21C26 1 56 0 58 19Q46 19 43 13Q39 20 29 21Z" fill="#68412b"/><path d="M36 39l7 10 8-10" fill="white"/></g></symbol>
+<symbol id="heart" viewBox="0 0 86 75"><path d="M43 68C26 55 7 43 7 25C7 5 31 0 43 17C55 0 79 5 79 25C79 43 60 55 43 68Z" fill="url(#red)" stroke="#7d223d" stroke-width="3.4"/><path d="M16 25Q18 15 28 16" fill="none" stroke="white" stroke-linecap="round" stroke-width="5" opacity=".8"/></symbol>
+</defs></svg>
+<main id="home">
+<div class="sky">
+<header class="wrap">
+<a class="brand" href="#home"><img src="./art/star.webp" alt=""><span><strong data-name>Little Stars</strong><small data-tag>Kids Learning Center</small></span></a>
+<nav id="nav"><a href="#home" class="active">Home</a><a href="#about">About Us</a><a href="#programs">Programs</a><a href="#activities">Activities</a><button data-gallery>Gallery</button><a href="#contact">Contact</a></nav>
+<button class="btn yellow enroll" data-enroll>Enroll Now <svg><use href="#arrow"/></svg></button>
+<button id="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav">☰</button>
+</header>
+<section class="hero">
+<svg class="cloud c1"><use href="#puff"/></svg><svg class="cloud c2"><use href="#puff"/></svg>
+<div class="garden"><img id="garden" alt="Children riding a smiling blue bus to school beside a pink teddy bear on a swing" fetchpriority="high"></div>
+<svg class="cloudbank" viewBox="0 0 1440 600" preserveAspectRatio="none" aria-hidden="true">
+<path fill="#fff" d="M0 175 Q24 86 131 97 C186 99 196 37 315 41 C429 38 452 114 572 106 C531 212 564 301 599 387 Q623 466 698 519 Q778 598 1093 567 Q1345 561 1440 502 V601 H0Z"/>
+</svg>
+<div class="headline"><h1></h1><p id="intro"></p>
+<div class="actions"><a class="btn yellow" href="#programs">Discover More <svg><use href="#arrow"/></svg></a><button class="btn video" id="watch"><span class="play"></span> Watch Video</button></div></div>
+<div class="starfield" aria-hidden="true"><b class="star s1">★</b><b class="star s2">★</b><b class="star s3">★</b><b class="star s4">★</b><b class="star s5">★</b></div>
+</section>
+</div>
+<section class="benefit-zone" id="about" aria-label="About us">
+<img class="monster" src="./art/monster.webp" alt="">
+<div class="features"></div>
+<img class="butterfly" src="./art/butterfly.webp" alt="">
+</section>
+<section id="programs" class="wrap section">
+<h2 class="star-title">Our Programs</h2><div class="programs"></div>
+</section>
+<section id="activities">
+<svg class="wave" viewBox="0 0 1000 50" preserveAspectRatio="none"><path d="M0 18 Q50 40 110 19 T229 20 T365 18 T510 18 T660 20 T798 19 T924 19 Q965 35 1000 15V50H0Z"/></svg>
+<div class="wrap activity-wrap"><div><h2>Fun Activities<br>Happy Learning</h2><p>From arts to adventures, every activity is a step towards growth.</p><button id="viewAll" class="btn yellow">View All Activities <svg><use href="#arrow"/></svg></button></div>
+<div class="activities"></div></div>
+<svg class="wave reverse" viewBox="0 0 1000 50" preserveAspectRatio="none"><path d="M0 18 Q50 40 110 19 T229 20 T365 18 T510 18 T660 20 T798 19 T924 19 Q965 35 1000 15V50H0Z"/></svg>
+</section>
+<section id="contact">
+<div class="wrap family">
+<div class="phone"><div>Welcome to<br><strong data-name>Little Stars</strong>!</div><img src="./art/tiger.webp" alt=""></div>
+<div class="app"></div>
+<div class="tour"></div>
+</div><div class="wrap amenities"></div>
+</section>
+</main>
+<footer><div class="wrap">
+<div><a class="brand" href="#home"><img src="./art/star.webp" alt=""><span><strong data-name></strong><small data-tag></small></span></a><p id="footerCopy"></p></div>
+<div><h3>Quick Links</h3><a href="#about">About Us</a><a href="#programs">Programs</a><a href="#activities">Activities</a><button data-gallery>Gallery</button></div>
+<div><h3>Information</h3><button data-enroll>Admissions</button><a href="#contact">School Tours</a><a href="./admin/">Admin preview</a></div>
+<div id="info"></div>
+<img src="./art/bear.webp" alt="">
+</div><div class="copyright"></div></footer>
+<dialog id="modal"><button class="close" aria-label="Close">×</button><div id="inside"></div></dialog>
+</body></html>
